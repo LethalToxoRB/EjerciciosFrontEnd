@@ -16,11 +16,14 @@ img{
 
 .container{
     width: 120rem;
-    margin: 0t;
+    margin: 0 auto;
+   
 }
 
 .navbar{
     display: flex;
+    justify-content: space-between;
+    color: #FA6ECB;
 }
 
 .navbar a{
@@ -29,9 +32,17 @@ img{
 
 .nav-items{
     display: flex;
-    flex-basis: 80%;
+
 }
   
 .nav-items li{
     margin-left: 1rem;
+    font-size:  3rem;
+    list-style: none;
+    
+}
+
+.nav-items li a{
+    text-decoration: none;
+    color: #FA6ECB;
 }
