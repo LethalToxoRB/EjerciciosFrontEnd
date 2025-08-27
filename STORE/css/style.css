@@ -10,7 +10,28 @@ body{
     font-size: 1.6rem; /** 1rem = 10 px **/
 }
 
-.tittle{
-    color:red
+img{
+    max-width: 100%;
+}
+
+.container{
+    width: 120rem;
+    margin: 0t;
+}
+
+.navbar{
+    display: flex;
+}
+
+.navbar a{
+    flex-basis: 5%;
+}
+
+.nav-items{
+    display: flex;
+    flex-basis: 80%;
 }
   
+.nav-items li{
+    margin-left: 1rem;
+}
